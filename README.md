@@ -8,6 +8,20 @@
 
 ---
 
+## Navegação
+
+- [Objetivo](#objetivo)
+- [Fluxo pretendido](#fluxo-pretendido)
+- [Tecnologias e conceitos](#tecnologias-e-conceitos)
+- [Estrutura observada](#estrutura-observada)
+- [Execução e ambiente](#execucao-e-ambiente)
+- [Estado atual e limitações conhecidas](#estado-atual-e-limitacoes-conhecidas)
+- [Segurança e operação](#seguranca-e-operacao)
+- [Roadmap](#roadmap)
+- [Status atual](#status-atual)
+
+---
+
 ## Objetivo
 
 O **Nginx Status Monitor** explora automação de tarefas administrativas em Linux por meio de um script Bash. A proposta é consultar o serviço Nginx, registrar o resultado em arquivos de log e montar uma página HTML simples para consulta.
