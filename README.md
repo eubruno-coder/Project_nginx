@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/readme-banner.svg" alt="NGINX STATUS MONITOR — BASH · LINUX · SYSTEMD" width="100%"></p>
+
 # Nginx Status Monitor
 
 > Laboratório Bash para consultar o estado do serviço Nginx em Linux, registrar verificações e gerar um relatório HTML.
@@ -20,7 +22,29 @@
 - [Roadmap](#roadmap)
 - [Status atual](#status-atual)
 
+- [Visão visual](#visao-visual)
 ---
+
+## Visão visual
+
+### Fluxo de execução
+
+O diagrama representa o fluxo pretendido pelo protótipo. O script ainda requer correções de escopo, caminhos e permissões antes de ser utilizado operacionalmente.
+
+### Arquitetura e fluxo
+
+```mermaid
+flowchart TD
+  RUN["Execução do script Bash"] --> CHECK["systemctl is-active nginx"]
+  CHECK -->|active| LOGA["Log de serviço ativo"]
+  CHECK -->|inativo / erro| LOGI["Log de serviço inativo"]
+  LOGA --> HTML["Geração do relatório HTML"]
+  LOGI --> HTML
+  HTML --> WEB["/var/www/html/status_nginx.html"]
+```
+
+---
+
 
 ## Objetivo
 
